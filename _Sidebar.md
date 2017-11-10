@@ -1,8 +1,7 @@
-[Home]()
-+ [Page A-1]
-+ [Page A-1]
-+ [Page A-1]
-+ [Page A-1]
-+ [Page A-1]
-+ [Page A-1]
-+ [Page A-1]
++ [Home](https://github.com/MSP-Waves/Coucou.sandbox/wiki)
++ [Page A-1](https://github.com/MSP-Waves/Coucou.sandbox/wiki/Page-A1)
+    + [Page A-2](https://github.com/MSP-Waves/Coucou.sandbox/wiki/Page-A2)
+    + [Page A-3](https://github.com/MSP-Waves/Coucou.sandbox/wiki/Page-A3)
++ [Page B-1](https://github.com/MSP-Waves/Coucou.sandbox/wiki/Page-B1)
+    + [Page B-2](https://github.com/MSP-Waves/Coucou.sandbox/wiki/Page-B2)
++ [Page C-1](https://github.com/MSP-Waves/Coucou.sandbox/wiki/Page-C1)
